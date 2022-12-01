@@ -1,1 +1,3 @@
-Welcome to the Femboi_OwO wiki!
+# Welcome to the Femboi_OwO wiki!
+
+I'm not sure how to write this and if I miss something, but I will try my best to write it as good as I can.
